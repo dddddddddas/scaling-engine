@@ -26,7 +26,7 @@ for studio_id in HARDCODED_STUDIO_IDS:
 
 # ── Step 2: Top 5 trending studios ───────────────────────────────────────────
 print("\n=== Top 5 Trending Studios ===")
-trending = sa.search_studios(query="add everything", mode="popular", limit=500)
+trending = sa.search_studios(query="add everything", mode="trending", limit=500)
 for s in trending:
     if str(s.id) in HARDCODED_STUDIO_IDS:
         print(f"⟳ Skipped [{s.id}] {s.title} (already added above)")
